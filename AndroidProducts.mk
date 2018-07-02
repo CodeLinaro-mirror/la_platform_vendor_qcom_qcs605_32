@@ -1,2 +1,2 @@
 PRODUCT_MAKEFILES := \
-	$(LOCAL_DIR)/qcs605.mk
+	$(LOCAL_DIR)/qcs605_32.mk
