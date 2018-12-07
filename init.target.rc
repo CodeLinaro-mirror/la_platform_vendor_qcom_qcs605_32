@@ -438,7 +438,7 @@ service hvdcp_opti /system/vendor/bin/hvdcp_opti
 service qmmf-server /vendor/bin/qmmf-server
     class late_start
     user media
-    group audio camera
+    group audio camera oem_2901
 
 service qmmf-webserver /vendor/bin/qmmf-webserver-zygote
     class late_start
